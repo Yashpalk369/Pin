@@ -1,0 +1,7 @@
+{
+  "name": "AI Pinterest Pin Generator",
+  "description": "A web app to generate three stunning Pinterest pins (2:3 ratio, 1000×1500px) using Google's advanced image generation AI. Users can provide an image and a prompt, or an image URL to create unique designs.",
+  "requestFramePermissions": [
+    "clipboard-read"
+  ]
+}
