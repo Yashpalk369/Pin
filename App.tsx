@@ -9,6 +9,7 @@ import { SparklesIcon, XCircleIcon, RotateCcwIcon, TimerIcon } from './component
 import { GeneratedPinDetails } from './components/GeneratedPinDetails';
 import { checkRateLimit, recordApiCall } from './services/rateLimiter';
 import { PinPreviewModal } from './components/PinPreviewModal';
+import { PinterestDownloader } from './components/PinterestDownloader';
 
 export type CreationMode = 'text-image' | 'text-only';
 export type PinDetails = { titles: string[], description: string };
@@ -325,6 +326,7 @@ const App: React.FC = () => {
         </header>
 
         <div className="space-y-8">
+          <PinterestDownloader />
             <ApiKeyInput 
                 initialApiKey={apiKey}
                 onSave={handleApiKeySave}
