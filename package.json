@@ -1,7 +1,7 @@
 {
-  "name": "ai-pinterest-pin-generator",
+  "name": "pinterest-video-downloader",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,9 +10,7 @@
   },
   "dependencies": {
     "react": "^19.1.1",
-    "@google/genai": "^1.19.0",
-    "react-dom": "^19.1.1",
-    "react-image-crop": "11.0.5"
+    "react-dom": "^19.1.1"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
